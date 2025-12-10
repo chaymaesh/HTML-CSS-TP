@@ -1,0 +1,76 @@
+h1 {
+    color: #b62121;  
+    font-size: 20px;
+    font-family: Arial;
+    text-align: center;
+    background-color: #f5eda6;
+
+}
+
+.lol1 {
+    font-family: Arial ;
+    font-size: 16px;
+    color: rgb(150, 91, 192);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.lol {
+    font-family: Arial ;
+    font-size: 16px;
+    color: #874eaf;
+    text-align: center;
+}
+
+.p1 {
+    font-family: Arial;
+    text-indent: 20px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.titre {
+    font-family: Arial;
+    font-size: 15px;
+    color:steelblue;
+    font-weight: bold;
+}
+
+.p3 {
+    font-family: 'Times New Roman';
+    font-size: 12px;
+    margin-left: 37px;
+    margin-right: 37px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.sousT {
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+.pT {
+    text-indent: 12px;
+    margin-top: 10px;
+    margin-bottom: 20px ;
+}
+
+.p32 {
+    font-family: 'Times New Roman';
+    font-size: 12px;
+    margin-left: 37px;
+    margin-right: 37px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.pT4 {
+    font-family: 'Courier New';
+    font-size: 12px;
+    margin-top: 10px;
+    margin-bottom: 20px ;
+    color: hwb(209 35% 1%);
+
+}

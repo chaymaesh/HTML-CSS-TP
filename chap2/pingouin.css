@@ -1,0 +1,38 @@
+html {
+background-image: url(images/feuilles.png); 
+    background-repeat: repeat; 
+
+}
+
+body {
+    background-image: url(images/pingouin.png);
+     background-repeat: no-repeat;
+     background-attachment: fixed;
+     background-position: top center;
+     position:absolute;    
+}   
+
+       
+ 
+
+
+
+h1 {
+    font-family: 'Times New Roman' ;
+    color: blueviolet;
+    font-size: 60px;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 45px;
+}
+
+p {
+    color: #ffffff;
+    font-size: 30px;
+}
+
+.p2 {
+    font-style: italic;
+}

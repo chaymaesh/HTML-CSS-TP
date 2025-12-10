@@ -1,0 +1,27 @@
+.pT:hover {
+    color: green;
+    font-style: italic;
+}
+
+.p32:hover{
+    color: green;
+    font-style: italic;
+}
+
+
+h1:active{
+text-decoration: underline;
+}
+
+.lol1:active{
+    text-decoration: underline;
+}
+
+.titre:active{
+    text-decoration: underline;
+}
+
+.sousT:active{
+    text-decoration: underline;
+}
+
